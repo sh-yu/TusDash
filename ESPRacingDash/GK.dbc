@@ -1,0 +1,122 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_: 
+BU_: ECU 
+BO_ 809 DME2: 7 ECU
+   SG_ Coolant_TEMP : 15|8@0+ (0.75,-48) [-48|142.5] "C" Vector__XXX
+   SG_ Atmosphere_P1 : 23|8@0+ (2,598) [600|1106] "hPa" Vector__XXX
+   SG_ Gas_Pedal_Position : 47|8@0+ (0.390625,0) [0|99.2] "%" Vector__XXX
+   SG_ CAN_Version : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ ENG_Stop_stat : 39|8@0+ (0.390625,0) [0|99.2] "%" Vector__XXX
+   SG_ Fuel_type : 55|4@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ TCU_config : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 790 DME1: 7 ECU
+   SG_ RPM : 16|16@1+ (0.25,0) [0|10000] "rpm" Vector__XXX
+   SG_ Indexed_ENG_Torque : 15|8@0+ (0.39,0) [0|100] "%" Vector__XXX
+   SG_ Torque/Max_toruqe : 39|8@0+ (0.39,0) [0|100] "%" Vector__XXX
+   SG_ Key_Stat : 0|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ F_N_ENG_CAN : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ TCS_CAN_connection : 2|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ Fuel_cut : 3|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ Torque_status : 5|2@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ AC_Comp : 6|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ Torque_measure_err : 7|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ ENG_Torque_Loss : 47|8@0+ (0.39,0) [0|100] "%" Vector__XXX
+   SG_ Speed : 55|8@0+ (1,0) [0|255] "kmh" Vector__XXX
+   SG_ TQI_MAF_CAN : 56|8@0+ (0.39,0) [0|100] "%" Vector__XXX
+
+BO_ 1349 DME4: 4 ECU
+   SG_ fuel_consume : 8|16@1+ (0.128,0) [0|8389] "microliters" Vector__XXX
+   SG_ ENG_check_lamp : 1|1@0+ (1,0) [0|1] "" Vector__XXX
+   SG_ Atmosphere_P1 : 7|5@0+ (25.4,0) [0|1] "mmHg" Vector__XXX
+   SG_ Battery_V : 31|8@0+ (0.1,0) [0|99] "v" Vector__XXX
+
+BA_DEF_ BO_ "GenMsgBackgroundColor" STRING ;
+BA_DEF_ BO_ "GenMsgForegroundColor" STRING ;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_ BO_ "matchingcriteria" INT 0 0;
+BA_DEF_ BO_ "filterlabeling" INT 0 0;
+BA_DEF_DEF_ "GenMsgBackgroundColor" "#ffffff";
+BA_DEF_DEF_ "GenMsgForegroundColor" "#000000";
+BA_DEF_DEF_ "matchingcriteria" 0;
+BA_DEF_DEF_ "filterlabeling" 0;
+CM_ SG_ 809 Coolant_TEMP "냉각수_온도";
+CM_ SG_ 809 Atmosphere_P1 "주변_압력";
+CM_ SG_ 809 Gas_Pedal_Position "가속_페달_위치";
+CM_ SG_ 809 CAN_Version "CAN_Version";
+CM_ SG_ 809 ENG_Stop_stat "엔진_정지_확인";
+CM_ SG_ 809 Fuel_type "연료_종류";
+CM_ SG_ 809 TCU_config "TCU_구성";
+CM_ SG_ 790 RPM "엔진_회전수";
+CM_ SG_ 790 Indexed_ENG_Torque "인덱싱된_엔진_토크";
+CM_ SG_ 790 Torque/Max_toruqe "C_TQ_STND_대비_엔진_토크_비율";
+CM_ SG_ 790 Key_Stat "키ON시_1";
+CM_ SG_ 790 F_N_ENG_CAN "Error_–_engine_speed_signal";
+CM_ SG_ 790 TCS_CAN_connection "TCS의_CAN메세지_수신_확인";
+CM_ SG_ 790 Fuel_cut "퓨엘컷";
+CM_ SG_ 790 Torque_status "토크_개입_상태";
+CM_ SG_ 790 AC_Comp "에어컨_컴프레서_릴레이_활성";
+CM_ SG_ 790 Torque_measure_err "토크_계산_오류";
+CM_ SG_ 790 ENG_Torque_Loss "엔진_토크_손실";
+CM_ SG_ 790 Speed "속도";
+CM_ SG_ 790 TQI_MAF_CAN "Theoretical_engine_torque_in_percentage_of_C_TQ_STND_after_charge_intervention";
+CM_ SG_ 1349 fuel_consume "연료_소비량";
+CM_ SG_ 1349 ENG_check_lamp "엔진_경고등";
+CM_ SG_ 1349 Atmosphere_P1 "대기_압력";
+CM_ SG_ 1349 Battery_V "배터리_전압";
+VAL_ 809 Fuel_type 0 "" 255 "Gasoline";
+VAL_ 809 TCU_config 0 "";
+VAL_ 790 Key_Stat 0 "Terminal_15_-_key_off" 1 "Terminal_15_-_key_on";
+VAL_ 790 Torque_status 0 "The_desired_intervention_regarding_ignition_angle_retardation_and_cylinder_shut-off_is_executed." 1 "The_desired_intervention_regarding_ignition_angle_retardation_and_cylinder_shut-off_is_executed;_however,_the_requested_target_torque_can_not_be_adjusted_precisely_(torque_steps)" 2 "The_torque_reduction_regarding_the_ignition_angle_retardation_cannot_be_completely_executed._A_cylinder_shut-off_is_not_possible_at_this_time._Therefore_a_remaining_torque_(as_difference_between_TQI_ASR/GS_REQ_and_TQI_AV)_is_present_and_cannot_be_reduced." 3 "The_desired_torque_intervention_for_TCS_regarding_the_ignition_angle_and_cylinder_shut-off_can_no_longer_be_executed._The_torque_intervention_is_terminated,_the_engine_management_system_resets_the_requested_engine_torque_to_the_TQI_value_using_a_ramp.";
+VAL_ 790 AC_Comp 0 "Air_conditioner_compressor_relay_disabled" 1 "Air_conditioner_compressor_relay_activated";
+VAL_ 790 Torque_measure_err 1 "Error_on_torque_measure_or_calculation";
+VAL_ 1349 ENG_check_lamp 1 "Check_engine_/_malfunction_indication_lamp_turned_on";

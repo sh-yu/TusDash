@@ -1,0 +1,12 @@
+#
+# Wavefront material file
+# Created in RealityScan
+# Engine version v2.2.0.119430
+#
+
+newmtl mesh_Model_24
+Ka 1 1 1
+Kd 1 1 1
+d 1
+Ns 0
+illum 1
